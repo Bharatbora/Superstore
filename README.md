@@ -32,7 +32,7 @@ The dataset contains transactional-level details of sales. Key columns include:
 
 - Cleaned raw data in **Excel**:
   - Standardized date formats for `Order Date` and `Ship Date`.  
-  - Verified consistency of categorical values (`Category`, `Region`, `Segment`).  
+  - Verified consistency of categorical values (`Category`, `Region', `Segment`).  
   - Handled missing or inconsistent entries.  
   - Checked for duplicates and removed them.  
 
